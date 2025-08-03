@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.idea/
+*.lock
+
+# VS Code
+.vscode/
